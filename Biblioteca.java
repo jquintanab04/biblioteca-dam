@@ -15,4 +15,11 @@ public class Biblioteca {
     }
 
 
+    public void mostrarLibros() {
+        for (Libro l: libros) {
+            System.out.println(libros);
+        }
+    }
+
+
 }
