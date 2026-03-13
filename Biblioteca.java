@@ -10,6 +10,9 @@ public class Biblioteca {
     }
 
 
+    public void agregarLibro(Libro l) {
+        libros.add(l);
+    }
 
 
 }
