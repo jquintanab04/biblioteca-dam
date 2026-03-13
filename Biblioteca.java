@@ -27,4 +27,9 @@ public class Biblioteca {
     }
 
 
+    public void devolverLibro(Libro l) {
+        libros.add(l);
+    }
+
+
 }
